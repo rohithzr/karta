@@ -6,7 +6,7 @@
 > positioning material. Benchmark numbers are self-published unless noted
 > otherwise and should be treated as claims until independently reproduced.
 >
-> Last compiled: 2026-12-10.
+> Last compiled: 2026-12-11.
 
 ## Legend
 
@@ -461,6 +461,7 @@
 | 2026-12-09 | **Added 5 backfilled papers** missed by prior runs: MemArbiter (arxiv 2608.02113, Aug 2026 — decision-time memory arbitration, 5 functional banks, ALFWorld 92.5% at 750-token budget +25.4 pp); MemCodex (arxiv 2609.39765, Sep 2026 — self-programming hierarchical memory, +10.1% task success, 3.4× fewer tokens); MOSAIC omni-modal benchmark (arxiv 2610.29249, Oct 2026 — 923 Qs across text/image/video/audio, 4-stage diagnostic); OmniMemBench (arxiv 2611.41580, Nov 2026, NeurIPS — 103 characters, 6,655 QAs, 4 context tiers); Deterministic Conflict Resolution / CRT (arxiv 2611.41382, Nov 30 — LLM-free multi-agent conflict resolution, replayable decisions). No new system launches, benchmark results, or tracked-repo releases beyond the above detected today. | [arxiv 2608.02113](https://arxiv.org/abs/2608.02113), [arxiv 2609.39765](https://arxiv.org/abs/2609.39765), [arxiv 2610.29249](https://arxiv.org/abs/2610.29249), [arxiv 2611.41580](https://arxiv.org/abs/2611.41580), [arxiv 2611.41382](https://arxiv.org/abs/2611.41382) |
 | 2026-12-10 | **ByteRover archived (Sep 27, 2026)**: campfirein/byterover-cli repository is now archived (read-only); latest release was v3.16.1 (May 27, 2026); notable systems entry status updated | [github.com/campfirein/byterover-cli](https://github.com/campfirein/byterover-cli) |
 | 2026-12-10 | **Added AMIE paper** (arxiv 2610.34977, Oct 2026 — not captured by prior runs): Adaptive Memory Index Evolution — plug-in access-control layer updating per-memory access state from retrieval activity without changing stored content; +0.70–3.37 pp across all 15 comparisons (5 retrieval-based hosts × 3 benchmarks) | [arxiv 2610.34977](https://arxiv.org/abs/2610.34977) |
+| 2026-12-11 | No significant changes detected in tracked sources. All findings from today's research sweep (tracked repos Oct 4–Dec 11, benchmark leaderboards, arxiv) already captured by prior runs through 2026-12-10. | Scheduled run |
 
 ---
 
