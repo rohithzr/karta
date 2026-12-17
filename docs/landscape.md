@@ -6,7 +6,7 @@
 > positioning material. Benchmark numbers are self-published unless noted
 > otherwise and should be treated as claims until independently reproduced.
 >
-> Last compiled: 2026-12-16.
+> Last compiled: 2026-12-17.
 
 ## Legend
 
@@ -489,6 +489,7 @@
 | 2026-12-16 | **Added FlashMEM** (arxiv 2612.11982, Dec 7, 2026): co-designs compact agent memory with LLM serving for KV cache reuse; 30.2% faster TTFT vs. state-of-the-art position-independent caching (PIC); 84.6% less persistent KV storage vs. RAG with PIC (abstract figures via secondary source, not independently verified) | [arxiv 2612.11982](https://arxiv.org/abs/2612.11982) |
 | 2026-12-16 | **Added 4 new December 2026 papers**: SeaMem (arxiv 2612.13756 — structured evidence access for long-term agent memory; owner-scoped read budgets; no scores reliably confirmed); DEC-MEM (arxiv 2612.14007 — deconfounded memory for ML-engineer agents; avoids wrongly discarding hypotheses with confounded negative outcomes); CertMem (arxiv 2612.24625 — answers only when consistent across all consistent memory repairs, otherwise reports "undetermined"); Beyond Source Records (arxiv 2612.06827 — memory control benchmark; whether source-record updates propagate to derived artifacts; 1,900 task scenarios + 4,550 diagnostic queries) | [arxiv 2612.13756](https://arxiv.org/abs/2612.13756), [arxiv 2612.14007](https://arxiv.org/abs/2612.14007), [arxiv 2612.24625](https://arxiv.org/abs/2612.24625), [arxiv 2612.06827](https://arxiv.org/abs/2612.06827) |
 | 2026-12-16 | **Added Where Did the Evidence Go? (backfill)** (arxiv 2611.10170, Nov 2026 — missed by prior runs): proof-set loss diagnostic in long-term conversational memory; two failure modes — complete evidence sets never found (retrieval failure) and found turns dropped before answer generation (truncation failure); provenance-constrained requirement discovery + setwise selection help but gains remain modest; 108 questions in 10 conversations; Qwen3-32B judge | [arxiv 2611.10170](https://arxiv.org/abs/2611.10170) |
+| 2026-12-17 | No significant changes detected in tracked sources. All findings from today's research sweep already captured by prior runs through 2026-12-16. | Scheduled run |
 
 ---
 
