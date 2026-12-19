@@ -492,6 +492,7 @@
 | 2026-12-16 | **Added Where Did the Evidence Go? (backfill)** (arxiv 2611.10170, Nov 2026 — missed by prior runs): proof-set loss diagnostic in long-term conversational memory; two failure modes — complete evidence sets never found (retrieval failure) and found turns dropped before answer generation (truncation failure); provenance-constrained requirement discovery + setwise selection help but gains remain modest; 108 questions in 10 conversations; Qwen3-32B judge | [arxiv 2611.10170](https://arxiv.org/abs/2611.10170) |
 | 2026-12-17 | No significant changes detected in tracked sources. All findings from today's research sweep already captured by prior runs through 2026-12-16. | Scheduled run |
 | 2026-12-18 | **Added 1 backfilled paper**: When Stored Evidence Stops Being Usable (arxiv 2605.07313, NeurIPS 2026 E&D — scale-conditioned evaluation of agent memory; HippoRAG loses 16–20 pp reliability as irrelevant sessions accumulate). Tracked repos checked via release pages: Hindsight v1.3.2 and Honcho v3.8.0 remain latest (already captured). | [arxiv 2605.07313](https://arxiv.org/abs/2605.07313) |
+| 2026-12-19 | No significant changes detected in tracked sources. | Scheduled run |
 
 ---
 
