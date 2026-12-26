@@ -502,6 +502,7 @@
 | 2026-12-23 | **Hindsight v1.4.1 (Dec 22, 2026)**: fixes a session sweep that crashed on every tick in v1.4.0; retain fixes for entity label keys and oversized items without a document ID; ingest extensions can drop the original file; clearer error when PyAV is missing; notable systems entry updated to v1.4.1. | [github.com/vectorize-io/hindsight/releases](https://github.com/vectorize-io/hindsight/releases) |
 | 2026-12-24 | No significant changes detected in tracked sources. | Scheduled run |
 | 2026-12-25 | **Added 1 backfilled paper**: MRAgent (arxiv 2606.06036, Jun 2026 — Cue-Tag-Content graph memory with active reconstruction; up to 23% relative gain on LoCoMo/LongMemEval, absolute scores not confirmed). Hindsight v1.4.1 (Dec 22) and other recent papers already tracked. Primary-repo release checks for non-karta repos were unavailable this run (no GitHub access); Hindsight checked via releases page. | [arxiv 2606.06036](https://arxiv.org/abs/2606.06036), [github.com/vectorize-io/hindsight/releases](https://github.com/vectorize-io/hindsight/releases) |
+| 2026-12-26 | No significant changes detected in tracked sources. | Scheduled run |
 
 ---
 
